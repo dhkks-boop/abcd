@@ -4,45 +4,51 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>마음사진 · 김동홍 · 위암 전절제 생존기</title>
+<title>김동홍TV · 비움과 채움의 정원 · 마음사진 생존기</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
 :root {
-  --bg:        #0d1117;
-  --bg2:       #131920;
-  --bg3:       #1a2430;
-  --line:      rgba(255,255,255,0.07);
-  --gold:      #c8965a;
-  --gold2:     #e8b87a;
-  --red:       #c0392b;
-  --red-soft:  #e74c3c;
-  --teal:      #2ecc71;
-  --teal-soft: #27ae60;
-  --txt:       #e8e0d8;
-  --txt-dim:   #8a8070;
-  --txt-soft:  #b8a898;
-  --cream:     #f5efe6;
-  --white:     #ffffff;
+  --sand:       #f5efe6;
+  --sand-dark:  #e8ddd0;
+  --stone:      #8a8070;
+  --stone-dark: #5c5448;
+  --gold:       #b8966e;
+  --gold2:      #d4b896;
+  --ink:        #2c2420;
+  --ink-light:  #4a3f38;
+  --cream:      #faf6f0;
+  --dark-bg:    #0d1117;
+  --dark-bg2:   #131920;
+  --dark-bg3:   #1a2430;
+  --dark-line:  rgba(255,255,255,0.07);
+  --dark-gold:  #c8965a;
+  --dark-gold2: #e8b87a;
+  --red:        #c0392b;
+  --red-soft:   #e74c3c;
+  --teal:       #2ecc71;
+  --txt:        #e8e0d8;
+  --txt-dim:    #8a8070;
+  --txt-soft:   #b8a898;
 }
 
 *{margin:0;padding:0;box-sizing:border-box;}
-
 html{scroll-behavior:smooth;}
-
 body{
-  background:var(--bg);
-  color:var(--txt);
+  background:var(--cream);
+  color:var(--ink);
   font-family:'Noto Sans KR',sans-serif;
   line-height:1.75;
   overflow-x:hidden;
 }
 
-/* ─── NAV ─── */
+/* ══════════════════════════════
+   NAV
+══════════════════════════════ */
 nav{
   position:sticky;top:0;z-index:200;
-  background:rgba(13,17,23,0.92);
+  background:rgba(13,17,23,0.95);
   backdrop-filter:blur(16px);
-  border-bottom:1px solid var(--line);
+  border-bottom:1px solid rgba(184,150,110,0.2);
   padding:0 1.5rem;
   display:flex;align-items:center;justify-content:space-between;
   height:54px;
@@ -50,22 +56,24 @@ nav{
 .nav-logo{
   font-family:'Noto Serif KR',serif;
   font-size:0.95rem;font-weight:700;
-  color:var(--gold);letter-spacing:0.08em;
+  color:var(--dark-gold2);letter-spacing:0.08em;
 }
-.nav-links{list-style:none;display:flex;gap:1.4rem;}
+.nav-links{list-style:none;display:flex;gap:0;flex-wrap:wrap;}
 .nav-links a{
-  text-decoration:none;font-size:0.75rem;
-  color:var(--txt-dim);letter-spacing:0.05em;
+  text-decoration:none;font-size:0.73rem;
+  color:var(--txt-dim);letter-spacing:0.04em;
+  padding:0 0.7rem;
   transition:color .2s;
 }
-.nav-links a:hover{color:var(--gold);}
+.nav-links a:hover{color:var(--dark-gold2);}
 
-/* ─── BRAND BANNER ─── */
+/* ══════════════════════════════
+   BRAND BANNER
+══════════════════════════════ */
 .brand-banner{
-  background:linear-gradient(135deg,#1a0e06,#2d1a0a);
+  background:linear-gradient(135deg,#1a0e06 0%,#2d1a0a 100%);
   border-bottom:1px solid rgba(200,150,90,0.3);
-  padding:1.2rem 1.5rem;
-  text-align:center;
+  padding:1.3rem 1.5rem;text-align:center;
   position:relative;overflow:hidden;
 }
 .brand-banner::before{
@@ -74,156 +82,130 @@ nav{
 }
 .brand-title{
   font-family:'Noto Serif KR',serif;
-  font-size:1.1rem;font-weight:700;
-  color:var(--gold2);letter-spacing:0.12em;
-  position:relative;
+  font-size:1.2rem;font-weight:700;
+  color:var(--dark-gold2);letter-spacing:0.14em;position:relative;
 }
-.brand-sub{
-  font-size:0.72rem;color:rgba(200,150,90,0.6);
+.brand-subtitle{
+  font-size:0.73rem;color:rgba(200,150,90,0.65);
   letter-spacing:0.1em;margin-top:0.2rem;position:relative;
 }
-.brand-btns{
+.brand-links{
   display:flex;justify-content:center;gap:0.8rem;
-  margin-top:0.8rem;position:relative;
+  margin-top:0.8rem;position:relative;flex-wrap:wrap;
 }
-.brand-btn{
+.brand-link{
   padding:0.3rem 0.9rem;
-  border:1px solid rgba(200,150,90,0.4);
+  border:1px solid rgba(200,150,90,0.45);
   border-radius:20px;font-size:0.7rem;
-  color:var(--gold2);text-decoration:none;
-  transition:all .2s;
+  color:var(--dark-gold2);text-decoration:none;
+  transition:all .22s;
 }
-.brand-btn:hover{background:rgba(200,150,90,0.15);border-color:var(--gold2);}
+.brand-link:hover{background:rgba(200,150,90,0.15);border-color:var(--dark-gold2);}
 
-/* ─── HERO ─── */
-.hero{
-  min-height:92vh;
+/* ══════════════════════════════
+   ① 정원 HERO (밝은 모래 톤)
+══════════════════════════════ */
+.hero-garden{
+  min-height:90vh;
   display:flex;flex-direction:column;
   justify-content:center;align-items:center;
-  text-align:center;padding:5rem 1.5rem;
-  position:relative;overflow:hidden;
-  background:radial-gradient(ellipse at 50% 60%,#1f0e07 0%,#0d1117 70%);
+  text-align:center;padding:5rem 2rem;
+  position:relative;
+  background:var(--sand);overflow:hidden;
 }
-.hero-pulse{
+.hero-ripple{
   position:absolute;
+  width:600px;height:600px;
   border-radius:50%;
-  border:1px solid rgba(200,150,90,0.1);
+  border:1px solid rgba(184,150,110,0.18);
   top:50%;left:50%;
   transform:translate(-50%,-50%);
-  animation:pulse 5s ease-out infinite;
+  animation:rippleExpand 6s ease-out infinite;
 }
-.hero-pulse:nth-child(1){width:300px;height:300px;}
-.hero-pulse:nth-child(2){width:500px;height:500px;animation-delay:1.7s;}
-.hero-pulse:nth-child(3){width:700px;height:700px;animation-delay:3.4s;}
-@keyframes pulse{
-  0%{opacity:.6;transform:translate(-50%,-50%) scale(.6);}
-  100%{opacity:0;transform:translate(-50%,-50%) scale(1.6);}
+.hero-ripple:nth-child(2){animation-delay:2s;}
+.hero-ripple:nth-child(3){animation-delay:4s;}
+@keyframes rippleExpand{
+  0%{transform:translate(-50%,-50%) scale(.3);opacity:.6;}
+  100%{transform:translate(-50%,-50%) scale(2.2);opacity:0;}
 }
-.hero-heart{
-  font-size:4rem;
-  margin-bottom:1.5rem;
-  position:relative;z-index:2;
-  animation:heartbeat 2s ease-in-out infinite;
+.hero-stone{
+  width:88px;height:88px;
+  background:radial-gradient(circle at 38% 35%,#9e918a,#5c5448);
+  border-radius:50% 46% 54% 44% / 48% 52% 48% 52%;
+  box-shadow:0 12px 40px rgba(0,0,0,0.2),inset 0 -4px 12px rgba(0,0,0,0.15);
+  position:relative;z-index:2;margin-bottom:2.2rem;
+  animation:floatStone 5s ease-in-out infinite;
 }
-@keyframes heartbeat{
-  0%,100%{transform:scale(1);}
-  14%{transform:scale(1.15);}
-  28%{transform:scale(1);}
-  42%{transform:scale(1.08);}
-  70%{transform:scale(1);}
+@keyframes floatStone{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-8px);}
 }
 .hero-eyebrow{
-  font-size:0.72rem;letter-spacing:0.25em;
+  font-size:0.7rem;letter-spacing:0.22em;
   color:var(--gold);text-transform:uppercase;
-  margin-bottom:0.8rem;position:relative;z-index:2;
+  margin-bottom:0.9rem;position:relative;z-index:2;
 }
-.hero-name{
+.hero-garden-title{
   font-family:'Noto Serif KR',serif;
-  font-size:clamp(2rem,6vw,4rem);
-  font-weight:900;
-  color:var(--white);
-  line-height:1.2;
-  margin-bottom:0.6rem;
+  font-size:clamp(1.9rem,5vw,3.3rem);
+  font-weight:700;color:var(--ink);
+  line-height:1.35;margin-bottom:1rem;
   position:relative;z-index:2;
 }
-.hero-name span{color:var(--gold2);}
-.hero-title-ko{
+.hero-garden-title em{font-style:normal;color:var(--gold);}
+.hero-garden-desc{
+  font-size:0.98rem;color:var(--stone);
+  max-width:540px;position:relative;z-index:2;margin-bottom:1.8rem;
+}
+.hero-garden-quote{
   font-family:'Noto Serif KR',serif;
-  font-size:clamp(1rem,2.5vw,1.4rem);
-  font-weight:300;
-  color:var(--txt-soft);
-  letter-spacing:0.12em;
-  margin-bottom:2rem;
-  position:relative;z-index:2;
-}
-.hero-badge{
-  display:inline-flex;align-items:center;gap:0.5rem;
-  padding:0.55rem 1.4rem;
-  background:rgba(192,57,43,0.15);
-  border:1px solid rgba(192,57,43,0.5);
-  border-radius:30px;
-  font-size:0.82rem;
-  color:#ff9980;
-  position:relative;z-index:2;
-  margin-bottom:1rem;
-}
-.hero-badge-dot{
-  width:8px;height:8px;border-radius:50%;
-  background:var(--red-soft);
-  animation:blink 1.5s step-end infinite;
-}
-@keyframes blink{50%{opacity:0;}}
-.hero-survive{
-  font-family:'Noto Serif KR',serif;
-  font-size:clamp(1.2rem,3vw,1.8rem);
-  font-weight:700;
-  color:var(--teal);
-  position:relative;z-index:2;
-  margin-top:0.5rem;
-}
-.hero-years{
-  font-size:clamp(2.5rem,8vw,5rem);
-  font-family:'Noto Serif KR',serif;
-  font-weight:900;
-  color:var(--gold2);
-  line-height:1;
-  position:relative;z-index:2;
-}
-.hero-years-sub{
-  font-size:0.85rem;color:var(--txt-dim);
-  letter-spacing:0.1em;position:relative;z-index:2;
-  margin-top:0.3rem;
+  font-size:1.05rem;font-weight:600;
+  color:var(--stone-dark);
+  background:rgba(255,255,255,0.75);
+  border-left:3px solid var(--gold);
+  padding:1rem 1.6rem;border-radius:0 8px 8px 0;
+  max-width:540px;position:relative;z-index:2;
 }
 
-/* ─── DATETIME ─── */
+/* ══════════════════════════════
+   실시간 시계 바
+══════════════════════════════ */
 .datetime-bar{
-  background:linear-gradient(90deg,#1a0e06,#0d1117,#1a0e06);
-  border-top:1px solid rgba(200,150,90,0.2);
-  border-bottom:1px solid rgba(200,150,90,0.2);
-  padding:1.8rem 1.5rem;
-  text-align:center;
+  background:var(--stone-dark);
+  padding:1.8rem 2rem;text-align:center;
+  position:relative;overflow:hidden;
+}
+.datetime-bar::before{
+  content:'';position:absolute;inset:0;
+  background:repeating-linear-gradient(
+    45deg,transparent,transparent 30px,
+    rgba(184,150,110,0.04) 30px,rgba(184,150,110,0.04) 31px
+  );
 }
 .dt-date{
   font-family:'Noto Serif KR',serif;
-  font-size:clamp(0.9rem,2vw,1.1rem);
-  color:var(--gold);letter-spacing:0.1em;
+  font-size:clamp(1rem,2.5vw,1.35rem);
+  color:var(--gold2);letter-spacing:0.1em;position:relative;
 }
 .dt-time{
   font-family:'Noto Serif KR',serif;
-  font-size:clamp(2rem,5vw,3rem);
-  font-weight:300;color:var(--gold2);
-  letter-spacing:0.12em;margin-top:0.2rem;
+  font-size:clamp(2rem,5.5vw,3.2rem);
+  font-weight:300;color:var(--dark-gold2);
+  letter-spacing:0.1em;margin-top:0.25rem;position:relative;
 }
-.dt-colon{animation:blink 1s step-end infinite;}
+.dt-colon{animation:blinkC 1s step-end infinite;}
+@keyframes blinkC{50%{opacity:0;}}
 .dt-msg{
-  font-size:0.75rem;color:var(--txt-dim);
-  letter-spacing:0.12em;margin-top:0.4rem;
+  font-size:0.74rem;color:rgba(212,184,150,0.55);
+  letter-spacing:0.12em;margin-top:0.4rem;position:relative;
 }
 
-/* ─── SECTION COMMON ─── */
-section{
-  padding:5rem 1.5rem;
-  max-width:960px;margin:0 auto;
+/* ══════════════════════════════
+   섹션 공통
+══════════════════════════════ */
+.sec-wrap{
+  padding:5rem 2rem;
+  max-width:1060px;margin:0 auto;
 }
 .sec-label{
   font-size:0.68rem;letter-spacing:0.25em;
@@ -232,307 +214,566 @@ section{
 .sec-title{
   font-family:'Noto Serif KR',serif;
   font-size:clamp(1.5rem,3.5vw,2.1rem);
-  font-weight:700;color:var(--white);
+  font-weight:700;color:var(--ink);
   margin-bottom:0.5rem;line-height:1.4;
 }
-.sec-sub{
-  font-size:0.88rem;color:var(--txt-dim);
-  margin-bottom:2.5rem;max-width:560px;
-}
+.sec-title-light{color:var(--txt);}
+.sec-sub{font-size:0.87rem;color:var(--stone);margin-bottom:2.5rem;max-width:560px;}
+.sec-sub-light{color:var(--txt-dim);}
 .divider{
-  width:50px;height:2px;
+  width:52px;height:2px;
   background:linear-gradient(to right,var(--gold),transparent);
   margin:0.8rem 0 2.5rem;
 }
 
-/* ─── 생존 타임라인 ─── */
+/* ══════════════════════════════
+   A급 vs S급
+══════════════════════════════ */
+.grade-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:2px;background:var(--sand-dark);
+  border-radius:16px;overflow:hidden;
+  box-shadow:0 8px 40px rgba(0,0,0,0.08);
+}
+.grade-card{
+  background:var(--cream);padding:2.8rem 2.2rem;
+  text-align:center;transition:background .3s;
+}
+.grade-card:hover{background:var(--sand);}
+.grade-icon{font-size:2.8rem;margin-bottom:1rem;}
+.grade-badge{
+  display:inline-block;font-family:'Noto Serif KR',serif;
+  font-size:1.3rem;font-weight:700;
+  color:var(--stone-dark);margin-bottom:0.3rem;
+}
+.grade-badge.s{color:var(--gold);}
+.grade-label{font-size:0.76rem;color:var(--stone);letter-spacing:0.08em;margin-bottom:1rem;}
+.grade-desc{font-size:0.86rem;color:var(--ink-light);line-height:1.8;}
+
+/* ══════════════════════════════
+   감정 연금술 프로세스
+══════════════════════════════ */
+.bg-sand{background:var(--sand);}
+.process-flow{
+  display:flex;align-items:stretch;
+  border-radius:16px;overflow:hidden;
+  box-shadow:0 8px 40px rgba(0,0,0,0.08);
+}
+.process-step{
+  flex:1;padding:2.3rem 1.6rem;
+  position:relative;transition:transform .3s;
+}
+.process-step:hover{transform:translateY(-4px);z-index:1;}
+.process-step:nth-child(1){background:#2c2420;color:var(--sand);}
+.process-step:nth-child(2){background:var(--stone-dark);color:var(--sand);}
+.process-step:nth-child(3){background:var(--stone);color:var(--cream);}
+.process-step:nth-child(4){background:var(--gold);color:var(--ink);}
+.process-num{
+  font-family:'Noto Serif KR',serif;font-size:2.3rem;
+  font-weight:300;opacity:.28;line-height:1;margin-bottom:0.7rem;
+}
+.process-name{
+  font-family:'Noto Serif KR',serif;font-size:0.98rem;
+  font-weight:700;margin-bottom:0.6rem;
+}
+.process-eng{font-size:0.67rem;letter-spacing:0.15em;opacity:.65;margin-bottom:0.9rem;}
+.process-desc{font-size:0.79rem;line-height:1.7;opacity:.9;}
+
+/* ══════════════════════════════
+   방어기제
+══════════════════════════════ */
+.defense-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;
+}
+.defense-card{
+  background:var(--cream);border:1px solid var(--sand-dark);
+  border-radius:14px;padding:1.8rem;
+  position:relative;overflow:hidden;
+  transition:box-shadow .3s,transform .3s;
+}
+.defense-card::before{
+  content:'';position:absolute;top:0;left:0;
+  width:4px;height:100%;background:var(--gold);
+  opacity:0;transition:opacity .3s;
+}
+.defense-card:hover{box-shadow:0 8px 28px rgba(0,0,0,0.1);transform:translateX(4px);}
+.defense-card:hover::before{opacity:1;}
+.defense-icon{font-size:1.7rem;margin-bottom:0.7rem;}
+.defense-name{
+  font-family:'Noto Serif KR',serif;font-size:1rem;
+  font-weight:700;color:var(--stone-dark);margin-bottom:0.2rem;
+}
+.defense-eng{font-size:0.7rem;color:var(--gold);letter-spacing:0.1em;margin-bottom:0.7rem;}
+.defense-desc{font-size:0.82rem;color:var(--stone);line-height:1.75;}
+
+/* ══════════════════════════════
+   관계 기하학
+══════════════════════════════ */
+.circle-diagram{
+  display:flex;gap:3rem;align-items:center;flex-wrap:wrap;
+}
+.circle-visual{
+  position:relative;width:210px;height:210px;flex-shrink:0;
+}
+.circle-ring{
+  position:absolute;border-radius:50%;border:2px solid;
+  top:50%;left:50%;transform:translate(-50%,-50%);
+}
+.ring-1{width:58px;height:58px;background:var(--stone-dark);border-color:var(--stone-dark);}
+.ring-2{width:124px;height:124px;border-color:var(--gold);background:rgba(184,150,110,0.1);}
+.ring-3{width:196px;height:196px;border-color:var(--sand-dark);background:transparent;}
+.circle-center{
+  position:absolute;top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  font-size:0.62rem;color:var(--cream);font-weight:700;
+  text-align:center;z-index:10;line-height:1.3;
+}
+.circle-items{flex:1;min-width:250px;}
+.circle-item{
+  display:flex;align-items:flex-start;gap:0.9rem;
+  padding:1rem 0;border-bottom:1px solid var(--sand-dark);
+}
+.circle-item:last-child{border-bottom:none;}
+.circle-dot{width:11px;height:11px;border-radius:50%;margin-top:5px;flex-shrink:0;}
+.dot-center{background:var(--stone-dark);}
+.dot-mid{background:var(--gold);}
+.dot-outer{background:var(--sand-dark);border:2px solid var(--stone);}
+.circle-item-title{
+  font-family:'Noto Serif KR',serif;font-size:0.93rem;
+  font-weight:700;color:var(--ink);margin-bottom:0.25rem;
+}
+.circle-item-desc{font-size:0.79rem;color:var(--stone);line-height:1.65;}
+
+/* ══════════════════════════════
+   생애 대시보드
+══════════════════════════════ */
+.dashboard-row{display:flex;gap:1.4rem;flex-wrap:wrap;}
+.gauge-card{
+  flex:1;min-width:175px;
+  background:var(--cream);border:1px solid var(--sand-dark);
+  border-radius:16px;padding:1.8rem 1.4rem;text-align:center;
+  box-shadow:0 2px 14px rgba(0,0,0,0.04);
+}
+.gauge-name{font-size:0.76rem;color:var(--stone);letter-spacing:0.08em;margin-bottom:0.9rem;}
+.gauge-ring{position:relative;width:88px;height:88px;margin:0 auto 0.9rem;}
+.gauge-ring svg{transform:rotate(-90deg);width:88px;height:88px;}
+.gauge-ring circle.bg{fill:none;stroke:var(--sand-dark);stroke-width:8;}
+.gauge-ring circle.fill{fill:none;stroke:var(--gold);stroke-width:8;stroke-linecap:round;}
+.gauge-pct{
+  position:absolute;top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  font-family:'Noto Serif KR',serif;font-size:1.15rem;
+  font-weight:700;color:var(--stone-dark);
+}
+.gauge-label{font-family:'Noto Serif KR',serif;font-size:0.95rem;font-weight:700;color:var(--ink);}
+
+/* ══════════════════════════════
+   오디세이 플랜
+══════════════════════════════ */
+.odyssey-grid{
+  display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.4rem;
+}
+.plan-card{
+  border-radius:16px;padding:2.3rem 1.8rem;
+  position:relative;overflow:hidden;transition:transform .3s;
+}
+.plan-card:hover{transform:translateY(-6px);}
+.plan-a{background:linear-gradient(135deg,#e8ddd0,#d4c8bc);}
+.plan-b{background:linear-gradient(135deg,var(--stone-dark),#3d3028);color:var(--sand);}
+.plan-c{background:linear-gradient(135deg,var(--gold),#a07850);color:var(--ink);}
+.plan-badge{
+  font-family:'Noto Serif KR',serif;font-size:2.3rem;
+  font-weight:700;opacity:.18;
+  position:absolute;top:0.8rem;right:1.2rem;line-height:1;
+}
+.plan-title{font-family:'Noto Serif KR',serif;font-size:1.05rem;font-weight:700;margin-bottom:0.25rem;}
+.plan-sub{font-size:0.7rem;letter-spacing:0.08em;opacity:.65;margin-bottom:0.9rem;}
+.plan-desc{font-size:0.83rem;line-height:1.75;opacity:.9;}
+
+/* ══════════════════════════════
+   웰다잉
+══════════════════════════════ */
+.welldying{
+  background:linear-gradient(135deg,#2c2420 0%,#3d3028 100%);
+  padding:5rem 2rem;text-align:center;
+  color:var(--sand);position:relative;overflow:hidden;
+}
+.welldying::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at center,rgba(184,150,110,0.12) 0%,transparent 65%);
+}
+.welldying-hourglass{
+  font-size:4.5rem;margin-bottom:1.4rem;position:relative;
+  animation:rotateHG 8s ease-in-out infinite;
+}
+@keyframes rotateHG{
+  0%,45%{transform:rotate(0deg);}
+  50%,95%{transform:rotate(180deg);}
+}
+.welldying-title{
+  font-family:'Noto Serif KR',serif;
+  font-size:clamp(1.4rem,4vw,2.2rem);font-weight:700;
+  color:var(--gold2);margin-bottom:0.9rem;position:relative;
+}
+.welldying-quote{
+  font-family:'Noto Serif KR',serif;font-size:1.05rem;
+  color:rgba(212,184,150,.8);margin-bottom:1.4rem;position:relative;
+}
+.welldying-desc{
+  font-size:0.87rem;color:rgba(245,239,230,.7);
+  max-width:540px;margin:0 auto;line-height:1.9;position:relative;
+}
+
+/* ══════════════════════════════
+   ─── 구분선 ─── (정원→생존기)
+══════════════════════════════ */
+.section-divider{
+  background:var(--dark-bg);
+  padding:3.5rem 2rem;text-align:center;
+  border-top:2px solid var(--dark-gold);
+  border-bottom:2px solid var(--dark-gold);
+}
+.section-divider-inner{
+  max-width:700px;margin:0 auto;
+}
+.sd-label{
+  font-size:0.7rem;letter-spacing:0.22em;
+  color:var(--dark-gold);text-transform:uppercase;margin-bottom:0.6rem;
+}
+.sd-title{
+  font-family:'Noto Serif KR',serif;
+  font-size:clamp(1.4rem,4vw,2.2rem);
+  font-weight:700;color:var(--txt);
+  line-height:1.45;margin-bottom:1rem;
+}
+.sd-title span{color:var(--dark-gold2);}
+.sd-desc{font-size:0.87rem;color:var(--txt-dim);line-height:1.85;}
+
+/* ══════════════════════════════
+   ② 생존기 HERO (어두운 다크 톤)
+══════════════════════════════ */
+.hero-survive{
+  min-height:80vh;
+  display:flex;flex-direction:column;
+  justify-content:center;align-items:center;
+  text-align:center;padding:5rem 2rem;
+  position:relative;overflow:hidden;
+  background:radial-gradient(ellipse at 50% 60%,#1f0e07 0%,#0d1117 70%);
+}
+.hero-pulse{
+  position:absolute;border-radius:50%;
+  border:1px solid rgba(200,150,90,0.1);
+  top:50%;left:50%;transform:translate(-50%,-50%);
+  animation:hpulse 5s ease-out infinite;
+}
+.hero-pulse:nth-child(1){width:300px;height:300px;}
+.hero-pulse:nth-child(2){width:520px;height:520px;animation-delay:1.7s;}
+.hero-pulse:nth-child(3){width:740px;height:740px;animation-delay:3.4s;}
+@keyframes hpulse{
+  0%{opacity:.55;transform:translate(-50%,-50%) scale(.6);}
+  100%{opacity:0;transform:translate(-50%,-50%) scale(1.6);}
+}
+.hero-heart{
+  font-size:3.8rem;margin-bottom:1.4rem;
+  position:relative;z-index:2;
+  animation:heartbeat 2s ease-in-out infinite;
+}
+@keyframes heartbeat{
+  0%,100%{transform:scale(1);}
+  14%{transform:scale(1.15);}
+  28%{transform:scale(1);}
+  42%{transform:scale(1.08);}
+}
+.hero-survive-eyebrow{
+  font-size:0.7rem;letter-spacing:0.22em;
+  color:var(--dark-gold);text-transform:uppercase;
+  margin-bottom:0.8rem;position:relative;z-index:2;
+}
+.hero-survive-name{
+  font-family:'Noto Serif KR',serif;
+  font-size:clamp(1.9rem,5.5vw,3.6rem);
+  font-weight:900;color:#fff;
+  line-height:1.2;margin-bottom:0.6rem;position:relative;z-index:2;
+}
+.hero-survive-name span{color:var(--dark-gold2);}
+.hero-survive-sub{
+  font-family:'Noto Serif KR',serif;
+  font-size:clamp(0.95rem,2.5vw,1.3rem);
+  font-weight:300;color:var(--txt-soft);
+  letter-spacing:0.12em;margin-bottom:1.8rem;position:relative;z-index:2;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:0.45rem;
+  padding:0.5rem 1.3rem;
+  background:rgba(192,57,43,.15);
+  border:1px solid rgba(192,57,43,.45);
+  border-radius:30px;font-size:0.8rem;
+  color:#ff9980;position:relative;z-index:2;margin-bottom:1rem;
+}
+.badge-dot{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--red-soft);animation:blinkC 1.5s step-end infinite;
+}
+.hero-survive-live{
+  font-family:'Noto Serif KR',serif;
+  font-size:clamp(1.1rem,2.5vw,1.6rem);font-weight:700;
+  color:var(--teal);position:relative;z-index:2;
+}
+.hero-survive-years{
+  font-size:clamp(2.5rem,7vw,4.5rem);
+  font-family:'Noto Serif KR',serif;font-weight:900;
+  color:var(--dark-gold2);line-height:1;position:relative;z-index:2;
+}
+.hero-survive-years-sub{
+  font-size:0.82rem;color:var(--txt-dim);
+  letter-spacing:0.1em;position:relative;z-index:2;margin-top:0.3rem;
+}
+
+/* ══════════════════════════════
+   타임라인
+══════════════════════════════ */
+.dark-sec{
+  background:var(--dark-bg);
+}
 .timeline{position:relative;padding-left:2.5rem;}
 .timeline::before{
   content:'';position:absolute;left:11px;top:0;bottom:0;
   width:2px;background:linear-gradient(to bottom,var(--red),var(--gold),var(--teal));
 }
-.tl-item{
-  position:relative;margin-bottom:2.5rem;
-}
+.tl-item{position:relative;margin-bottom:2.4rem;}
 .tl-dot{
   position:absolute;left:-2.5rem;top:4px;
   width:14px;height:14px;border-radius:50%;
-  border:2px solid var(--bg);
+  border:2px solid var(--dark-bg);
 }
 .tl-dot.red{background:var(--red-soft);}
-.tl-dot.gold{background:var(--gold);}
+.tl-dot.gold{background:var(--dark-gold);}
 .tl-dot.teal{background:var(--teal);}
-.tl-date{
-  font-size:0.72rem;letter-spacing:0.12em;
-  color:var(--txt-dim);margin-bottom:0.3rem;
-}
+.tl-date{font-size:0.7rem;letter-spacing:0.12em;color:var(--txt-dim);margin-bottom:0.25rem;}
 .tl-title{
-  font-family:'Noto Serif KR',serif;
-  font-size:1.05rem;font-weight:700;
-  color:var(--white);margin-bottom:0.4rem;
+  font-family:'Noto Serif KR',serif;font-size:1.02rem;font-weight:700;
+  color:#fff;margin-bottom:0.35rem;
 }
-.tl-desc{
-  font-size:0.85rem;color:var(--txt-soft);line-height:1.75;
-}
-.tl-highlight{
+.tl-desc{font-size:0.84rem;color:var(--txt-soft);line-height:1.75;}
+.tl-hl{
   display:inline-block;
-  background:rgba(192,57,43,0.15);
+  background:rgba(192,57,43,.15);
   border-left:3px solid var(--red-soft);
-  padding:0.6rem 1rem;border-radius:0 8px 8px 0;
-  font-size:0.82rem;color:#ffaa99;
-  margin-top:0.5rem;line-height:1.6;
+  padding:0.55rem 0.95rem;border-radius:0 8px 8px 0;
+  font-size:0.8rem;color:#ffaa99;margin-top:0.45rem;line-height:1.6;
 }
 
-/* ─── 철학 카드 ─── */
-.philosophy-bg{
-  background:linear-gradient(180deg,#0d1117 0%,#12191f 100%);
-  border-top:1px solid var(--line);
-  border-bottom:1px solid var(--line);
-  padding:1px 0;
-}
+/* ══════════════════════════════
+   철학 카드 (다크)
+══════════════════════════════ */
 .phil-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:1.5rem;
+  display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;
 }
 .phil-card{
-  background:var(--bg3);
-  border:1px solid var(--line);
-  border-radius:16px;
-  padding:2rem 1.8rem;
+  background:var(--dark-bg3);border:1px solid var(--dark-line);
+  border-radius:16px;padding:2rem 1.8rem;
   position:relative;overflow:hidden;
   transition:border-color .3s,transform .3s;
 }
 .phil-card::before{
-  content:'';position:absolute;
-  top:0;left:0;right:0;height:3px;
-  background:linear-gradient(90deg,var(--gold),transparent);
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--dark-gold),transparent);
   opacity:0;transition:opacity .3s;
 }
-.phil-card:hover{
-  border-color:rgba(200,150,90,0.3);
-  transform:translateY(-4px);
-}
+.phil-card:hover{border-color:rgba(200,150,90,.3);transform:translateY(-4px);}
 .phil-card:hover::before{opacity:1;}
-.phil-icon{
-  font-size:2rem;margin-bottom:1rem;
-}
+.phil-icon{font-size:1.8rem;margin-bottom:0.9rem;}
 .phil-title{
-  font-family:'Noto Serif KR',serif;
-  font-size:1.05rem;font-weight:700;
-  color:var(--gold2);margin-bottom:1rem;
+  font-family:'Noto Serif KR',serif;font-size:1rem;font-weight:700;
+  color:var(--dark-gold2);margin-bottom:0.9rem;
 }
 .phil-text{
-  font-size:0.85rem;color:var(--txt-soft);
-  line-height:1.9;
-  border-left:2px solid rgba(200,150,90,0.3);
-  padding-left:1rem;
+  font-size:0.84rem;color:var(--txt-soft);line-height:1.9;
+  border-left:2px solid rgba(200,150,90,.3);padding-left:1rem;
 }
 
-/* ─── 감사 섹션 ─── */
-.thanks-section{
+/* ══════════════════════════════
+   감사 섹션
+══════════════════════════════ */
+.thanks-sec{
   background:linear-gradient(135deg,#1a0a10,#0d1117);
-  padding:5rem 1.5rem;
-  text-align:center;
-  border-top:1px solid rgba(200,150,90,0.15);
-  border-bottom:1px solid rgba(200,150,90,0.15);
+  padding:5rem 2rem;text-align:center;
+  border-top:1px solid rgba(200,150,90,.15);
+  border-bottom:1px solid rgba(200,150,90,.15);
   position:relative;overflow:hidden;
 }
-.thanks-section::before{
-  content:'♡';
-  position:absolute;
-  font-size:30rem;
-  color:rgba(192,57,43,0.03);
-  top:50%;left:50%;
-  transform:translate(-50%,-50%);
+.thanks-sec::before{
+  content:'♡';position:absolute;
+  font-size:28rem;color:rgba(192,57,43,.03);
+  top:50%;left:50%;transform:translate(-50%,-50%);
   pointer-events:none;
 }
-.thanks-inner{
-  max-width:700px;margin:0 auto;position:relative;
-}
-.thanks-heart{font-size:3.5rem;margin-bottom:1.5rem;animation:heartbeat 2s ease-in-out infinite;}
+.thanks-inner{max-width:680px;margin:0 auto;position:relative;}
+.thanks-heart{font-size:3.2rem;margin-bottom:1.4rem;animation:heartbeat 2s ease-in-out infinite;}
 .thanks-title{
   font-family:'Noto Serif KR',serif;
-  font-size:clamp(1.3rem,4vw,2rem);
-  font-weight:700;color:var(--white);
-  margin-bottom:1.5rem;line-height:1.5;
+  font-size:clamp(1.2rem,3.5vw,1.9rem);font-weight:700;
+  color:#fff;margin-bottom:1.4rem;line-height:1.55;
 }
-.thanks-title em{color:var(--gold2);font-style:normal;}
+.thanks-title em{color:var(--dark-gold2);font-style:normal;}
 .thanks-name{
   display:inline-block;
-  font-family:'Noto Serif KR',serif;
-  font-size:1.4rem;font-weight:700;
+  font-family:'Noto Serif KR',serif;font-size:1.35rem;font-weight:700;
   color:#ff9999;
-  background:rgba(192,57,43,0.12);
-  border:1px solid rgba(192,57,43,0.3);
-  padding:0.6rem 2rem;border-radius:30px;
-  margin:0.5rem 0 1.5rem;
+  background:rgba(192,57,43,.12);
+  border:1px solid rgba(192,57,43,.3);
+  padding:0.55rem 1.8rem;border-radius:30px;
+  margin:0.4rem 0 1.4rem;
 }
-.thanks-msg{
-  font-size:0.9rem;color:var(--txt-soft);
-  line-height:2;
-}
+.thanks-msg{font-size:0.88rem;color:var(--txt-soft);line-height:2;}
 
-/* ─── 링크 카드 ─── */
-.links-bg{
-  background:var(--bg2);
-  padding:1px 0;
-  border-top:1px solid var(--line);
-}
+/* ══════════════════════════════
+   링크 카드 그리드
+══════════════════════════════ */
 .links-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:1.2rem;
-  max-width:960px;margin:0 auto;
+  display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;
 }
 .link-card{
-  display:flex;align-items:center;gap:1.1rem;
-  padding:1.4rem 1.6rem;
-  background:var(--bg3);
-  border:1px solid var(--line);
-  border-radius:14px;
-  text-decoration:none;
-  transition:all .28s;
-  position:relative;overflow:hidden;
+  display:flex;align-items:center;gap:1rem;
+  padding:1.3rem 1.5rem;
+  background:var(--dark-bg3);
+  border:1px solid var(--dark-line);
+  border-radius:14px;text-decoration:none;
+  transition:all .28s;position:relative;overflow:hidden;
 }
 .link-card::after{
-  content:'→';
-  position:absolute;right:1.2rem;top:50%;
+  content:'→';position:absolute;right:1.1rem;top:50%;
   transform:translateY(-50%) translateX(8px);
-  color:var(--gold);font-size:1rem;
+  color:var(--dark-gold);font-size:1rem;
   opacity:0;transition:all .25s;
 }
 .link-card:hover{
-  border-color:rgba(200,150,90,0.4);
-  background:#1f2a35;
-  transform:translateX(4px);
+  border-color:rgba(200,150,90,.4);
+  background:#1f2a35;transform:translateX(4px);
 }
 .link-card:hover::after{opacity:1;transform:translateY(-50%) translateX(0);}
 .link-icon{
-  font-size:2rem;width:48px;height:48px;
+  font-size:1.9rem;width:46px;height:46px;
   display:flex;align-items:center;justify-content:center;
-  background:rgba(200,150,90,0.08);
-  border-radius:12px;flex-shrink:0;
+  background:rgba(200,150,90,.08);border-radius:11px;flex-shrink:0;
 }
-.link-body{}
 .link-name{
-  font-family:'Noto Serif KR',serif;
-  font-size:0.95rem;font-weight:700;
-  color:var(--txt);margin-bottom:0.2rem;
+  font-family:'Noto Serif KR',serif;font-size:0.93rem;font-weight:700;
+  color:var(--txt);margin-bottom:0.15rem;
 }
-.link-desc{font-size:0.75rem;color:var(--txt-dim);line-height:1.5;}
+.link-desc{font-size:0.73rem;color:var(--txt-dim);line-height:1.5;}
 
-/* ─── 관련 콘텐츠 ─── */
+/* ══════════════════════════════
+   최종 메시지 (밝은)
+══════════════════════════════ */
+.finale{
+  background:var(--sand);padding:5rem 2rem;text-align:center;
+}
+.finale-text{
+  font-family:'Noto Serif KR',serif;
+  font-size:clamp(1.05rem,2.8vw,1.55rem);font-weight:600;
+  color:var(--stone-dark);line-height:1.95;
+  max-width:640px;margin:0 auto 1.8rem;
+}
+.finale-sub{
+  font-size:0.87rem;color:var(--stone);
+  max-width:480px;margin:0 auto;line-height:1.85;
+}
+
+/* ══════════════════════════════
+   관련 콘텐츠
+══════════════════════════════ */
 .related-bg{
-  background:var(--bg);
-  padding:3.5rem 1.5rem;
-  border-top:1px solid var(--line);
+  background:var(--dark-bg2);padding:3.5rem 1.5rem;
+  border-top:1px solid var(--dark-line);
 }
-.related-head{
-  text-align:center;margin-bottom:2rem;
-}
+.related-head{text-align:center;margin-bottom:2rem;}
 .related-head-label{
-  font-size:0.68rem;letter-spacing:0.22em;
-  color:var(--gold);text-transform:uppercase;margin-bottom:0.4rem;
+  font-size:0.67rem;letter-spacing:0.22em;
+  color:var(--dark-gold);text-transform:uppercase;margin-bottom:0.4rem;
 }
 .related-head-title{
   font-family:'Noto Serif KR',serif;
-  font-size:1.2rem;font-weight:700;color:var(--txt);
+  font-size:1.15rem;font-weight:700;color:var(--txt);
 }
 .related-row{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:1rem;
-  max-width:900px;margin:0 auto;
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1rem;max-width:920px;margin:0 auto;
 }
 .rel-card{
-  display:flex;align-items:center;gap:0.9rem;
-  padding:1.2rem;
-  background:var(--bg2);
-  border:1px solid var(--line);
-  border-radius:14px;
-  text-decoration:none;
-  transition:all .25s;
+  display:flex;align-items:center;gap:0.85rem;
+  padding:1.1rem 1.2rem;
+  background:var(--dark-bg3);border:1px solid var(--dark-line);
+  border-radius:13px;text-decoration:none;transition:all .25s;
 }
 .rel-card:hover{
-  border-color:rgba(200,150,90,0.3);
-  transform:translateY(-3px);
-  background:var(--bg3);
+  border-color:rgba(200,150,90,.3);
+  transform:translateY(-3px);background:#1f2a35;
 }
 .rel-icon{
-  font-size:1.6rem;width:40px;height:40px;
+  font-size:1.5rem;width:38px;height:38px;
   display:flex;align-items:center;justify-content:center;
-  background:rgba(200,150,90,0.07);
-  border-radius:10px;flex-shrink:0;
+  background:rgba(200,150,90,.07);border-radius:10px;flex-shrink:0;
 }
-.rel-name{
-  font-size:0.85rem;font-weight:700;
-  color:var(--txt);margin-bottom:0.15rem;
-}
-.rel-desc{font-size:0.7rem;color:var(--txt-dim);}
+.rel-name{font-size:0.84rem;font-weight:700;color:var(--txt);margin-bottom:0.12rem;}
+.rel-desc{font-size:0.69rem;color:var(--txt-dim);}
 
-/* ─── FOOTER ─── */
+/* ══════════════════════════════
+   FOOTER
+══════════════════════════════ */
 footer{
-  background:#080c10;
-  border-top:1px solid var(--line);
-  padding:3rem 1.5rem 2rem;
-  text-align:center;
+  background:#080c10;border-top:1px solid var(--dark-line);
+  padding:3rem 1.5rem 2rem;text-align:center;
 }
 .ft-logo{
-  font-family:'Noto Serif KR',serif;
-  font-size:1rem;font-weight:700;
-  color:var(--gold2);letter-spacing:0.1em;
-  margin-bottom:0.4rem;
+  font-family:'Noto Serif KR',serif;font-size:1rem;font-weight:700;
+  color:var(--dark-gold2);letter-spacing:0.1em;margin-bottom:0.4rem;
 }
-.ft-phil{
-  font-size:0.72rem;color:rgba(200,150,90,0.5);
-  letter-spacing:0.08em;margin-bottom:1.2rem;
-}
+.ft-phil{font-size:0.71rem;color:rgba(200,150,90,.5);letter-spacing:0.08em;margin-bottom:1.1rem;}
 .ft-links{
-  display:flex;justify-content:center;
-  gap:1.5rem;flex-wrap:wrap;margin-bottom:1.2rem;
+  display:flex;justify-content:center;gap:1.4rem;
+  flex-wrap:wrap;margin-bottom:1rem;
 }
-.ft-links a{
-  color:var(--txt-dim);text-decoration:none;
-  font-size:0.76rem;transition:color .2s;
-}
-.ft-links a:hover{color:var(--gold2);}
-.ft-contact{
-  font-size:0.78rem;color:var(--txt-dim);
-  margin-bottom:1rem;letter-spacing:0.05em;
-}
-.ft-dt{
-  font-family:'Noto Serif KR',serif;
-  font-size:0.88rem;color:var(--gold);
-  margin-bottom:0.6rem;
-}
-.ft-copy{font-size:0.68rem;color:rgba(255,255,255,0.2);}
+.ft-links a{color:var(--txt-dim);text-decoration:none;font-size:0.75rem;transition:color .2s;}
+.ft-links a:hover{color:var(--dark-gold2);}
+.ft-contact{font-size:0.76rem;color:var(--txt-dim);margin-bottom:0.9rem;letter-spacing:0.04em;}
+.ft-dt{font-family:'Noto Serif KR',serif;font-size:0.88rem;color:var(--dark-gold);margin-bottom:0.55rem;}
+.ft-copy{font-size:0.67rem;color:rgba(255,255,255,.18);}
 
-/* ─── REVEAL ─── */
-.reveal{
-  opacity:0;transform:translateY(28px);
-  transition:opacity .7s ease,transform .7s ease;
-}
+/* ══════════════════════════════
+   REVEAL
+══════════════════════════════ */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease;}
 .reveal.visible{opacity:1;transform:translateY(0);}
 
-/* ─── RESPONSIVE ─── */
-@media(max-width:680px){
-  .nav-links{display:none;}
-  .phil-grid,
-  .links-grid,
-  .related-row{grid-template-columns:1fr;}
+/* ══════════════════════════════
+   RESPONSIVE
+══════════════════════════════ */
+@media(max-width:700px){
+  .nav-links a{padding:0 0.4rem;font-size:0.65rem;}
+  .grade-grid,.defense-grid,.odyssey-grid,
+  .phil-grid,.links-grid,.related-row{grid-template-columns:1fr;}
+  .process-flow{flex-direction:column;}
+  .circle-diagram{flex-direction:column;align-items:center;}
+  .dashboard-row{justify-content:center;}
+  .gauge-card{min-width:140px;}
 }
-@media(max-width:480px){
+@media(max-width:440px){
   .related-row{grid-template-columns:1fr 1fr;}
 }
 </style>
 </head>
 <body>
 
-<!-- NAV -->
+<!-- ══ NAV ══ -->
 <nav>
-  <div class="nav-logo">☀️ 김동홍TV · 마음사진</div>
+  <div class="nav-logo">☀️ 김동홍TV · 아침햇살 · 마음사진</div>
   <ul class="nav-links">
+    <li><a href="#garden">정원</a></li>
+    <li><a href="#process">프로세스</a></li>
+    <li><a href="#relation">관계</a></li>
+    <li><a href="#design">생애설계</a></li>
+    <li><a href="#welldying">웰다잉</a></li>
     <li><a href="#story">생존기</a></li>
     <li><a href="#philosophy">철학</a></li>
     <li><a href="#thanks">감사</a></li>
@@ -540,111 +781,362 @@ footer{
   </ul>
 </nav>
 
-<!-- BRAND BANNER -->
+<!-- ══ 브랜드 배너 ══ -->
 <div class="brand-banner">
   <div class="brand-title">☀️ 김동홍TV · 아침햇살 · 檀童</div>
-  <div class="brand-sub">자부심과 긍지를 가지고 나누며 살자 · 순간을 영원으로</div>
-  <div class="brand-btns">
-    <a href="https://merry-horse-a0b679.netlify.app" target="_blank" class="brand-btn">🌐 홈페이지</a>
-    <a href="https://dhkks5908-design.github.io/new-life/" target="_blank" class="brand-btn">📱 몸편한앱</a>
+  <div class="brand-subtitle">자부심과 긍지를 가지고 나누며 살자 · 순간을 영원으로</div>
+  <div class="brand-links">
+    <a href="https://merry-horse-a0b679.netlify.app" target="_blank" class="brand-link">🌐 홈페이지</a>
+    <a href="https://dhkks5908-design.github.io/new-life/" target="_blank" class="brand-link">📱 몸편한앱</a>
+    <a href="https://dhkks5908-design.github.io/life-without-stomach/" target="_blank" class="brand-link">🏥 위전절제</a>
+    <a href="https://www.youtube.com/@김동홍TV" target="_blank" class="brand-link">📺 YouTube</a>
   </div>
 </div>
 
-<!-- HERO -->
-<div class="hero">
-  <div class="hero-pulse"></div>
-  <div class="hero-pulse"></div>
-  <div class="hero-pulse"></div>
+<!-- ══════════════════════════════════
+     PART 1 : 비움과 채움의 정원
+══════════════════════════════════ -->
 
-  <div class="hero-heart">❤️</div>
-  <div class="hero-eyebrow">마음사진 · 김동홍 · Kim Dong Hong · 金東洪</div>
-  <h1 class="hero-name">위암 전절제<br><span>생존기</span></h1>
-  <p class="hero-title-ko">꿈 · 노력 · 소출 · 봉사</p>
-  <div class="hero-badge">
-    <div class="hero-badge-dot"></div>
-    2009년 3월 31일 위 전절제 수술 확정
+<!-- 정원 히어로 -->
+<div class="hero-garden" id="garden">
+  <div class="hero-ripple"></div>
+  <div class="hero-ripple"></div>
+  <div class="hero-ripple"></div>
+  <div class="hero-stone"></div>
+  <div class="hero-eyebrow">인생 후반전 마스터클래스</div>
+  <h1 class="hero-garden-title">
+    비움과 채움의 <em>정원</em><br>
+    품위 있는 인생 후반기와<br>웰다잉을 위한 생애 설계
+  </h1>
+  <p class="hero-garden-desc">유시민의 철학으로 다시 쓰는 인생 후반전 — 나이 들어가는 것이 아니라, 완성되어 가는 것입니다.</p>
+  <div class="hero-garden-quote">
+    "우리는 나이 들어가는 것이 아니라,<br>완성되어 가는 것입니다."
   </div>
-  <div class="hero-survive">살아 있습니다</div>
-  <div class="hero-years" id="surviveYears">16</div>
-  <div class="hero-years-sub">년째 생존 중 · <span id="surviveDetail"></span></div>
 </div>
 
-<!-- DATETIME -->
+<!-- 실시간 시계 -->
 <div class="datetime-bar">
   <div class="dt-date" id="liveDate">로딩 중...</div>
   <div class="dt-time" id="liveTime">--<span class="dt-colon">:</span>--<span class="dt-colon">:</span>--</div>
-  <div class="dt-msg">순간을 영원으로 간직 · 檀童(단동) 김동홍</div>
+  <div class="dt-msg">순간을 영원으로 · 자부심과 긍지를 가지고 나누며 살자</div>
 </div>
 
-<!-- 생존 스토리 -->
-<section id="story">
-  <div class="sec-label reveal">생존 스토리</div>
-  <h2 class="sec-title reveal">나이 70에 AI 도움받아<br>만든 암환자 생존법</h2>
-  <p class="sec-sub reveal">인텔 AI 교육의 도움을 받아 어거지로 만든 위암 환자 생존 기록입니다.</p>
-  <div class="divider reveal"></div>
+<!-- A급 vs S급 -->
+<div><div class="sec-wrap reveal" id="grade">
+  <div class="sec-label">인생의 등급</div>
+  <h2 class="sec-title">현실의 성공을 넘어선<br>궁극적 만족의 경지</h2>
+  <p class="sec-sub">단순한 성취를 넘어 — 조건에 흔들리지 않는 내면의 완성을 향해.</p>
+  <div class="divider"></div>
+  <div class="grade-grid">
+    <div class="grade-card">
+      <div class="grade-icon">⚙️</div>
+      <div class="grade-badge">A급 인생</div>
+      <div class="grade-label">현실적 이상향</div>
+      <p class="grade-desc">내가 좋아하는 일, 잘하는 일, 돈을 버는 일이 모두 일치하는 상태. 자아실현과 경제적 보상의 완벽한 결합.</p>
+    </div>
+    <div class="grade-card">
+      <div class="grade-icon">✨</div>
+      <div class="grade-badge s">S급 인생</div>
+      <div class="grade-label">궁극적 경지</div>
+      <p class="grade-desc">외부 조건을 아예 초월한 상태. 흔들리지 않는 자존감을 바탕으로 타인의 시선에서 자유로우며, 매 순간 충만한 기쁨을 느끼는 삶.</p>
+    </div>
+  </div>
+</div></div>
 
-  <div class="timeline reveal">
+<!-- 감정 연금술 3단계 -->
+<div class="bg-sand"><div class="sec-wrap reveal" id="process">
+  <div class="sec-label">감정의 연금술</div>
+  <h2 class="sec-title">마음의 찌꺼기를 휘발시키는<br>3단계 프로세스</h2>
+  <p class="sec-sub">독성 감정(toxic emotions)을 긍정적 통찰(positive insight)로 전환하는 실천법.</p>
+  <div class="divider"></div>
+  <div class="process-flow">
+    <div class="process-step">
+      <div class="process-num">독성</div>
+      <div class="process-name">Toxic Emotions</div>
+      <div class="process-eng">BEFORE</div>
+      <div class="process-desc">막연한 짜증, 분노, 불안 — 이름 붙이지 못한 채 쌓여가는 감정들.</div>
+    </div>
+    <div class="process-step">
+      <div class="process-num">01</div>
+      <div class="process-name">정지 · Pause</div>
+      <div class="process-eng">STEP ONE</div>
+      <div class="process-desc">6초 심호흡 또는 '4-7-8 호흡법'으로 즉각적인 감정 충동 차단.</div>
+    </div>
+    <div class="process-step">
+      <div class="process-num">02</div>
+      <div class="process-name">인식 · Identify</div>
+      <div class="process-eng">STEP TWO</div>
+      <div class="process-desc">'나는 지금 실망감을 느끼고 있다'고 정확한 이름 붙이기.</div>
+    </div>
+    <div class="process-step">
+      <div class="process-num">03</div>
+      <div class="process-name">재구성 · Reframe</div>
+      <div class="process-eng">STEP THREE</div>
+      <div class="process-desc">'이번 경험에서 무엇을 배울 수 있을까?'로 관점 전환.</div>
+    </div>
+  </div>
+</div></div>
+
+<!-- 4가지 방어기제 -->
+<div><div class="sec-wrap reveal" id="defense">
+  <div class="sec-label">조지 베일런트</div>
+  <h2 class="sec-title">상처를 지혜로 바꾸는<br>4가지 성숙한 방어기제</h2>
+  <div class="divider"></div>
+  <div class="defense-grid">
+    <div class="defense-card">
+      <div class="defense-icon">🛡️</div>
+      <div class="defense-name">억제</div>
+      <div class="defense-eng">SUPPRESSION</div>
+      <p class="defense-desc">힘듦에도 불구하고 긍정적인 것을 찾으며 삶의 균형을 유지하는 인내력.</p>
+    </div>
+    <div class="defense-card">
+      <div class="defense-icon">🤲</div>
+      <div class="defense-name">이타주의</div>
+      <div class="defense-eng">ALTRUISM</div>
+      <p class="defense-desc">자신의 결핍과 상처를 타인을 돕는 이타적 행동으로 승화시켜 연결감 회복.</p>
+    </div>
+    <div class="defense-card">
+      <div class="defense-icon">🎨</div>
+      <div class="defense-name">승화</div>
+      <div class="defense-eng">SUBLIMATION</div>
+      <p class="defense-desc">부정적 욕구나 상처를 예술·창조적 결과물로 변형, 사회적으로 용인되는 기쁨으로 표출.</p>
+    </div>
+    <div class="defense-card">
+      <div class="defense-icon">😄</div>
+      <div class="defense-name">유머</div>
+      <div class="defense-eng">HUMOR</div>
+      <p class="defense-desc">심각한 상황을 웃음과 농담으로 치환하여 마음의 평온을 다스림.</p>
+    </div>
+  </div>
+</div></div>
+
+<!-- 인간관계 다이어트 -->
+<div class="bg-sand"><div class="sec-wrap reveal" id="relation">
+  <div class="sec-label">사회적 미니멀리즘</div>
+  <h2 class="sec-title">인간관계 다이어트:<br>나를 지키는 거리의 기하학</h2>
+  <div class="divider"></div>
+  <div class="circle-diagram">
+    <div class="circle-visual">
+      <div class="circle-ring ring-3"></div>
+      <div class="circle-ring ring-2"></div>
+      <div class="circle-ring ring-1"></div>
+      <div class="circle-center">나<br>Me</div>
+    </div>
+    <div class="circle-items">
+      <div class="circle-item">
+        <div class="circle-dot dot-center"></div>
+        <div>
+          <div class="circle-item-title">중심원 — 나 (Me)</div>
+          <div class="circle-item-desc">타인의 시선에서 벗어나 온전히 나에게 집중하는 '혼자만의 시간'. 관계의 가장 중요한 출발점.</div>
+        </div>
+      </div>
+      <div class="circle-item">
+        <div class="circle-dot dot-mid"></div>
+        <div>
+          <div class="circle-item-title">중간원 — 의미 있는 연결</div>
+          <div class="circle-item-desc">'더 열심히 살아야겠다'는 긍정적 에너지를 주는 진정한 소통 대상. 질에 에너지를 집중.</div>
+        </div>
+      </div>
+      <div class="circle-item">
+        <div class="circle-dot dot-outer"></div>
+        <div>
+          <div class="circle-item-title">바깥원 — 적정 매너 거리</div>
+          <div class="circle-item-desc">에너지를 갉아먹는 사람. 미안함이나 죄책감 없이 과감히 멀어져야 할 경계선.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></div>
+
+<!-- 생애 대시보드 -->
+<div><div class="sec-wrap reveal" id="design">
+  <div class="sec-label">생애 설계 대시보드</div>
+  <h2 class="sec-title">완벽한 균형은 없다</h2>
+  <p class="sec-sub">4대 핵심 영역의 만족도를 평가하십시오. 단 2개만 충만해도 행복할 수 있습니다.</p>
+  <div class="divider"></div>
+  <div class="dashboard-row">
+    <div class="gauge-card">
+      <div class="gauge-name">사랑 · Love</div>
+      <div class="gauge-ring">
+        <svg viewBox="0 0 90 90"><circle class="bg" cx="45" cy="45" r="36"/>
+        <circle class="fill" cx="45" cy="45" r="36" stroke-dasharray="226.2" stroke-dashoffset="45.24"/></svg>
+        <div class="gauge-pct">80%</div>
+      </div>
+      <div class="gauge-label">❤️</div>
+    </div>
+    <div class="gauge-card">
+      <div class="gauge-name">놀이 · Play</div>
+      <div class="gauge-ring">
+        <svg viewBox="0 0 90 90"><circle class="bg" cx="45" cy="45" r="36"/>
+        <circle class="fill" cx="45" cy="45" r="36" stroke-dasharray="226.2" stroke-dashoffset="135.72"/></svg>
+        <div class="gauge-pct">40%</div>
+      </div>
+      <div class="gauge-label">🎮</div>
+    </div>
+    <div class="gauge-card">
+      <div class="gauge-name">건강 · Health</div>
+      <div class="gauge-ring">
+        <svg viewBox="0 0 90 90"><circle class="bg" cx="45" cy="45" r="36"/>
+        <circle class="fill" cx="45" cy="45" r="36" stroke-dasharray="226.2" stroke-dashoffset="22.62"/></svg>
+        <div class="gauge-pct">90%</div>
+      </div>
+      <div class="gauge-label">💪</div>
+    </div>
+    <div class="gauge-card">
+      <div class="gauge-name">일 · Work</div>
+      <div class="gauge-ring">
+        <svg viewBox="0 0 90 90"><circle class="bg" cx="45" cy="45" r="36"/>
+        <circle class="fill" cx="45" cy="45" r="36" stroke-dasharray="226.2" stroke-dashoffset="90.48"/></svg>
+        <div class="gauge-pct">60%</div>
+      </div>
+      <div class="gauge-label">💼</div>
+    </div>
+  </div>
+</div></div>
+
+<!-- 오디세이 플랜 -->
+<div class="bg-sand"><div class="sec-wrap reveal" id="odyssey">
+  <div class="sec-label">미래를 향한 3갈래의 지도</div>
+  <h2 class="sec-title">오디세이 계획 (Odyssey Plan)</h2>
+  <p class="sec-sub">인생을 하나의 모험으로 간주하고, 향후 5년 이내에 실행해 볼 3가지 대안 계획을 수립하십시오.</p>
+  <div class="divider"></div>
+  <div class="odyssey-grid">
+    <div class="plan-card plan-a">
+      <div class="plan-badge">A</div>
+      <div class="plan-title">Plan A — 연장</div>
+      <div class="plan-sub">CONTINUATION</div>
+      <p class="plan-desc">현재 삶의 방식에 발전적 내용을 추가하는 현실적 계획. 지금 하고 있는 것의 고도화.</p>
+    </div>
+    <div class="plan-card plan-b">
+      <div class="plan-badge">B</div>
+      <div class="plan-title">Plan B — 전환</div>
+      <div class="plan-sub">PIVOT</div>
+      <p class="plan-desc">Plan A에 문제가 생겼을 때를 대비한 완전히 다른 방향의 피벗 계획.</p>
+    </div>
+    <div class="plan-card plan-c">
+      <div class="plan-badge">C</div>
+      <div class="plan-title">Plan C — 꿈</div>
+      <div class="plan-sub">DREAM</div>
+      <p class="plan-desc">돈, 제약, 타인의 시선이 전혀 없다면 즉시 추진하고 싶은 가슴 뛰는 계획.</p>
+    </div>
+  </div>
+</div></div>
+
+<!-- 웰다잉 -->
+<div class="welldying" id="welldying">
+  <div class="welldying-hourglass">⏳</div>
+  <div class="welldying-title">웰다잉(Well-Dying):<br>궁극의 웰리빙(Well-Living)</div>
+  <div class="welldying-quote">'하루의 삶은 하루만큼의 죽음입니다.'</div>
+  <p class="welldying-desc">
+    죽음을 두려워하며 회피하는 대신 삶의 자연스러운 일부로 직시하십시오.<br>
+    잘 죽는 것을 염두에 둘 때, 생사를 초월한 영적 가치를 좇게 되며<br>
+    살아있는 모든 '현재'의 순간이 기쁨과 황홀감으로 충만해집니다.
+  </p>
+</div>
+
+<!-- 최종 메시지 -->
+<div class="finale">
+  <div class="sec-label" style="text-align:center;">오늘, 당신의 정원은</div>
+  <p class="finale-text">
+    '하루의 삶은 하루만큼의 죽음.<br>
+    오늘, 당신의 정원은 어떤 의미로 채워지고 있습니까?'<br><br>
+    불필요한 것을 비워낸 그 자리에,<br>
+    당신만의 온전한 기쁨과 지혜를 심으십시오.
+  </p>
+  <p class="finale-sub">잘 살아온 삶은 결코 아름다운 마무리를 두려워하지 않습니다.</p>
+</div>
+
+<!-- ══════════════════════════════════
+     구분선 — PART 1 → PART 2
+══════════════════════════════════ -->
+<div class="section-divider">
+  <div class="section-divider-inner">
+    <div class="sd-label">마음사진 · 생존기</div>
+    <h2 class="sd-title">
+      <span>꿈 · 노력 · 소출 · 봉사</span><br>
+      위암 전절제 생존기
+    </h2>
+    <p class="sd-desc">
+      2009년 3월 31일 위 전절제 수술 이후, 직접 살아온 기록을 나눕니다.<br>
+      나이 70에 AI의 도움을 받아 어거지로 만든 암환자 생존법입니다.
+    </p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     PART 2 : 마음사진 김동홍 생존기
+══════════════════════════════════ -->
+
+<!-- 생존기 히어로 -->
+<div class="hero-survive" id="story">
+  <div class="hero-pulse"></div>
+  <div class="hero-pulse"></div>
+  <div class="hero-pulse"></div>
+  <div class="hero-heart">❤️</div>
+  <div class="hero-survive-eyebrow">마음사진 · 김동홍 · Kim Dong Hong · 金東洪</div>
+  <h2 class="hero-survive-name">위암 전절제<br><span>생존기</span></h2>
+  <p class="hero-survive-sub">꿈 · 노력 · 소출 · 봉사</p>
+  <div class="hero-badge">
+    <div class="badge-dot"></div>
+    2009년 3월 31일 위 전절제 수술 확정
+  </div>
+  <div class="hero-survive-live">살아 있습니다</div>
+  <div class="hero-survive-years" id="surviveYears">16</div>
+  <div class="hero-survive-years-sub">년째 생존 중 · <span id="surviveDetail"></span></div>
+</div>
+
+<!-- 생존 타임라인 -->
+<div class="dark-sec"><div class="sec-wrap reveal">
+  <div class="sec-label" style="color:var(--dark-gold);">생존 스토리</div>
+  <h2 class="sec-title sec-title-light">나이 70에 AI 도움받아<br>만든 암환자 생존법</h2>
+  <p class="sec-sub sec-sub-light">인텔 AI 교육의 도움을 받아 직접 만든 위암 환자 생존 기록입니다.</p>
+  <div class="divider"></div>
+  <div class="timeline">
     <div class="tl-item">
       <div class="tl-dot red"></div>
       <div class="tl-date">2009년 3월 31일</div>
       <div class="tl-title">위암 확정 · 위 전절제 수술</div>
       <div class="tl-desc">고대 안암병원에서 위 전절제 수술을 받았습니다.</div>
-      <div class="tl-highlight">
-        담당 교수: 고대 안암병원 위상부내과<br>
-        <strong>김종길 교수</strong>
-      </div>
+      <div class="tl-hl">담당: 고대 안암병원 위상부내과 <strong>김종길 교수</strong></div>
     </div>
-
     <div class="tl-item">
       <div class="tl-dot gold"></div>
       <div class="tl-date">수술 이후</div>
       <div class="tl-title">♡ 위 전절제 환자 살아가는 것 ♡</div>
-      <div class="tl-desc">
-        위를 완전히 제거한 뒤에도 삶을 이어가는 방법을 직접 경험하고, 같은 처지의 환자들과 나누기 위해 기록을 시작했습니다.
-      </div>
+      <div class="tl-desc">위를 완전히 제거한 뒤에도 삶을 이어가는 방법을 직접 경험하고, 같은 처지의 환자들과 나누기 위해 기록을 시작했습니다.</div>
     </div>
-
     <div class="tl-item">
       <div class="tl-dot teal"></div>
       <div class="tl-date">현재 · 2026년</div>
       <div class="tl-title">AI로 만드는 생존 콘텐츠</div>
-      <div class="tl-desc">
-        나이 70에 인텔 AI 교육의 도움을 받아 암환자 생존법 웹사이트를 직접 제작. 경험을 나누고, 도움이 되고자 하는 마음으로 계속 이어갑니다.
-      </div>
+      <div class="tl-desc">나이 70에 인텔 AI 교육의 도움을 받아 암환자 생존법 웹사이트를 직접 제작. 경험을 나누고 도움이 되고자 계속 이어갑니다.</div>
     </div>
   </div>
-</section>
+</div></div>
 
-<!-- 철학 -->
-<div class="philosophy-bg">
-<section id="philosophy" style="max-width:960px;">
-  <div class="sec-label reveal">지켜야 될 행동 · 마음사진</div>
-  <h2 class="sec-title reveal">삶의 지혜를 담은<br>세 가지 이야기</h2>
-  <div class="divider reveal"></div>
-
+<!-- 철학 3가지 -->
+<div class="dark-sec"><div class="sec-wrap reveal" id="philosophy">
+  <div class="sec-label" style="color:var(--dark-gold);">지켜야 될 행동 · 마음사진</div>
+  <h2 class="sec-title sec-title-light">삶의 지혜를 담은<br>세 가지 이야기</h2>
+  <div class="divider"></div>
   <div class="phil-grid">
     <div class="phil-card reveal">
       <div class="phil-icon">🪞</div>
       <div class="phil-title">앞과 뒤</div>
       <p class="phil-text">
         거울은 앞에 두어야 하고, 등받이는 뒤에 두어야 한다.<br><br>
-        잘못은 앞에서 말해야 하고,<br>
-        칭찬은 뒤에서 해야 한다.
+        잘못은 앞에서 말해야 하고,<br>칭찬은 뒤에서 해야 한다.
       </p>
     </div>
-
     <div class="phil-card reveal">
       <div class="phil-icon">✊😊</div>
       <div class="phil-title">주먹과 미소</div>
       <p class="phil-text">
-        주먹을 앞세우면 친구가 사라지고,<br>
-        미소를 앞세우면 원수가 사라진다.<br><br>
-        미움을 앞세우면 상대편의 장점이 사라지고,<br>
-        사랑을 앞세우면 상대편의 단점이 사라진다.
+        주먹을 앞세우면 친구가 사라지고,<br>미소를 앞세우면 원수가 사라진다.<br><br>
+        미움을 앞세우면 상대편의 장점이 사라지고,<br>사랑을 앞세우면 상대편의 단점이 사라진다.
       </p>
     </div>
-
-    <div class="phil-card reveal" style="grid-column:1 / -1;">
+    <div class="phil-card reveal" style="grid-column:1/-1;">
       <div class="phil-icon">💑🤝</div>
       <div class="phil-title">애인과 친구</div>
       <p class="phil-text">
@@ -653,11 +1145,10 @@ footer{
       </p>
     </div>
   </div>
-</section>
-</div>
+</div></div>
 
-<!-- 감사 -->
-<div class="thanks-section" id="thanks">
+<!-- 감사 섹션 -->
+<div class="thanks-sec" id="thanks">
   <div class="thanks-inner">
     <div class="thanks-heart">💕</div>
     <h2 class="thanks-title">
@@ -673,58 +1164,38 @@ footer{
   </div>
 </div>
 
-<!-- 링크 -->
-<div class="links-bg">
-<section id="links">
-  <div class="sec-label reveal">바로가기</div>
-  <h2 class="sec-title reveal">도움이 되는 링크 모음</h2>
-  <div class="divider reveal"></div>
+<!-- 링크 모음 -->
+<div class="dark-sec"><div class="sec-wrap reveal" id="links">
+  <div class="sec-label" style="color:var(--dark-gold);">바로가기</div>
+  <h2 class="sec-title sec-title-light">도움이 되는 링크 모음</h2>
+  <div class="divider"></div>
   <div class="links-grid">
     <a href="https://dhkks5908-design.github.io/new-life/" target="_blank" class="link-card reveal">
       <div class="link-icon">📱</div>
-      <div class="link-body">
-        <div class="link-name">몸편한 앱</div>
-        <div class="link-desc">건강 관리 모바일 웹앱</div>
-      </div>
+      <div><div class="link-name">몸편한 앱</div><div class="link-desc">건강 관리 모바일 웹앱</div></div>
     </a>
     <a href="https://dhkks5908-design.github.io/life-without-stomach/" target="_blank" class="link-card reveal">
       <div class="link-icon">🏥</div>
-      <div class="link-body">
-        <div class="link-name">위 전절제 환자 살아가기</div>
-        <div class="link-desc">위 전절제 수술 후 생존법 안내</div>
-      </div>
+      <div><div class="link-name">위 전절제 환자 살아가기</div><div class="link-desc">위 전절제 수술 후 생존법</div></div>
     </a>
     <a href="https://www.youtube.com/@김동홍TV" target="_blank" class="link-card reveal">
       <div class="link-icon">📺</div>
-      <div class="link-body">
-        <div class="link-name">유튜브 김동홍TV</div>
-        <div class="link-desc">건강·AI·요리·생활 영상</div>
-      </div>
+      <div><div class="link-name">유튜브 김동홍TV</div><div class="link-desc">건강·AI·요리·생활 영상</div></div>
     </a>
     <a href="https://youtu.be/cpAcBivJ2xQ?si=yPCz1boZ6V4-2mJd" target="_blank" class="link-card reveal">
       <div class="link-icon">🎬</div>
-      <div class="link-body">
-        <div class="link-name">영상 1 · 생존 이야기</div>
-        <div class="link-desc">YouTube 영상 바로가기</div>
-      </div>
+      <div><div class="link-name">영상 1 · 생존 이야기</div><div class="link-desc">YouTube 영상 바로가기</div></div>
     </a>
     <a href="https://youtu.be/O7DdUT20CkA?si=EaP_Nbexp-ehaB0t" target="_blank" class="link-card reveal">
       <div class="link-icon">🎥</div>
-      <div class="link-body">
-        <div class="link-name">영상 2 · 건강 정보</div>
-        <div class="link-desc">YouTube 영상 바로가기</div>
-      </div>
+      <div><div class="link-name">영상 2 · 건강 정보</div><div class="link-desc">YouTube 영상 바로가기</div></div>
     </a>
     <a href="https://story.kakao.com/dhkim" target="_blank" class="link-card reveal">
       <div class="link-icon">💛</div>
-      <div class="link-body">
-        <div class="link-name">카카오스토리</div>
-        <div class="link-desc">마음사진 김동홍 이야기</div>
-      </div>
+      <div><div class="link-name">카카오스토리</div><div class="link-desc">마음사진 김동홍 이야기</div></div>
     </a>
   </div>
-</section>
-</div>
+</div></div>
 
 <!-- 관련 콘텐츠 -->
 <div class="related-bg">
@@ -747,7 +1218,7 @@ footer{
     </a>
     <a href="https://merry-horse-a0b679.netlify.app" target="_blank" class="rel-card">
       <div class="rel-icon">🤖</div>
-      <div><div class="rel-name">AI 활용법</div><div class="rel-desc">Claude·ChatGPT</div></div>
+      <div><div class="rel-name">AI 활용법</div><div class="rel-desc">Claude·ChatGPT·Gemini</div></div>
     </a>
     <a href="https://merry-horse-a0b679.netlify.app" target="_blank" class="rel-card">
       <div class="rel-icon">💻</div>
@@ -762,17 +1233,18 @@ footer{
 
 <!-- FOOTER -->
 <footer>
-  <div class="ft-logo">☀️ 김동홍TV · 아침햇살 · 檀童(단동)</div>
+  <div class="ft-logo">☀️ 김동홍TV · 아침햇살 · 檀童(단동) · 마음사진</div>
   <div class="ft-phil">자부심과 긍지를 가지고 나누며 살자 · 순간을 영원으로</div>
   <div class="ft-links">
     <a href="https://merry-horse-a0b679.netlify.app" target="_blank">🌐 홈페이지</a>
     <a href="https://dhkks5908-design.github.io/new-life/" target="_blank">📱 몸편한앱</a>
     <a href="https://dhkks5908-design.github.io/life-without-stomach/" target="_blank">🏥 위전절제</a>
     <a href="https://www.youtube.com/@김동홍TV" target="_blank">📺 YouTube</a>
+    <a href="https://story.kakao.com/dhkim" target="_blank">💛 카카오스토리</a>
   </div>
   <div class="ft-contact">📞 010-8378-4147 · Sc제일111-20-102839</div>
   <div class="ft-dt" id="footerDt">로딩 중...</div>
-  <div class="ft-copy">© <span id="footerYear">2026</span> 김동홍TV · 마음사진 · Kim Dong Hong. All rights reserved.</div>
+  <div class="ft-copy">© <span id="footerYear">2026</span> 김동홍TV · 마음사진 · Kim Dong Hong · 金東洪. All rights reserved.</div>
 </footer>
 
 <script>
@@ -780,15 +1252,15 @@ footer{
 const DAYS = ['일','월','화','수','목','금','토'];
 function tick() {
   const now = new Date();
-  const y = now.getFullYear();
-  const mo = now.getMonth()+1;
-  const d = now.getDate();
+  const y   = now.getFullYear();
+  const mo  = now.getMonth() + 1;
+  const d   = now.getDate();
   const day = DAYS[now.getDay()];
-  const h = now.getHours();
-  const mi = String(now.getMinutes()).padStart(2,'0');
-  const s = String(now.getSeconds()).padStart(2,'0');
+  const h   = now.getHours();
+  const mi  = String(now.getMinutes()).padStart(2,'0');
+  const s   = String(now.getSeconds()).padStart(2,'0');
   const ampm = h < 12 ? '오전' : '오후';
-  const h12 = String(h%12||12).padStart(2,'0');
+  const h12 = String(h % 12 || 12).padStart(2,'0');
 
   const dateStr = `${y}년 ${mo}월 ${d}일 (${day})`;
   const timeHTML = `${h12}<span class="dt-colon">:</span>${mi}<span class="dt-colon">:</span>${s}`;
@@ -799,19 +1271,19 @@ function tick() {
   const fd = document.getElementById('footerDt');
   const fy = document.getElementById('footerYear');
   if(ld) ld.textContent = dateStr;
-  if(lt) lt.innerHTML  = timeHTML;
+  if(lt) lt.innerHTML   = timeHTML;
   if(fd) fd.textContent = fullStr;
   if(fy) fy.textContent = y;
 }
-tick(); setInterval(tick,1000);
+tick(); setInterval(tick, 1000);
 
-// ── 생존 년수 계산 ──
+// ── 생존 년수 자동 계산 ──
 (function(){
-  const surgery = new Date(2009,2,31); // 2009-03-31
-  const now = new Date();
-  const diffMs = now - surgery;
-  const yrs = Math.floor(diffMs/(1000*60*60*24*365.25));
-  const days = Math.floor(diffMs/(1000*60*60*24));
+  const surgery = new Date(2009, 2, 31);
+  const now     = new Date();
+  const diffMs  = now - surgery;
+  const yrs     = Math.floor(diffMs / (1000*60*60*24*365.25));
+  const days    = Math.floor(diffMs / (1000*60*60*24));
   const el = document.getElementById('surviveYears');
   const de = document.getElementById('surviveDetail');
   if(el) el.textContent = yrs;
@@ -819,12 +1291,12 @@ tick(); setInterval(tick,1000);
 })();
 
 // ── 스크롤 reveal ──
-const obs = new IntersectionObserver(entries=>{
-  entries.forEach(e=>{
-    if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target);}
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting){ e.target.classList.add('visible'); obs.unobserve(e.target); }
   });
-},{threshold:0.1});
-document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+}, { threshold: 0.08 });
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
 </script>
 </body>
 </html>
